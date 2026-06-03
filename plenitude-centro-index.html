@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MiPlenitude - Centro de gestiones | papernest</title>
+  <meta name="description" content="Accede a MiPlenitude, descarga la app, encuentra los teléfonos oficiales y resuelve las gestiones más frecuentes en un solo lugar." />
+
+  <!-- Schema.org FAQPage para SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo accedo a MiPlenitude?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Entra en eniplenitude.com y haz clic en 'Área de Clientes'. Si no estás registrado, hazlo con tu DNI, datos personales y cuenta bancaria. Necesitas al menos un contrato activo con Plenitude."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuál es el teléfono de atención al cliente de Plenitude?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El teléfono de atención al cliente de Plenitude es el 900 373 763, disponible de lunes a viernes de 9 a 20h. Para nuevas contrataciones, llama al 900 264 833."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo descargo la app MiPlenitude?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La app MiPlenitude está disponible en Google Play (Android) y App Store (iOS). Permite gestionar facturas, consumo y recibir notificaciones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo pongo una reclamación a Plenitude?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Desde MiPlenitude → sección Reclamaciones, o enviando un email a clientes@eniplenitude.es. Si no recibes respuesta en 30 días, puedes acudir al servicio de Consumo de tu comunidad autónoma."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { margin: 0; background: #fff; }
+  </style>
+</head>
+<body>
+
+<!-- ==============================================================
+     CENTRO DE GESTIONES MIPLENITUDE - papernest
+     ============================================================== -->
+
+<div class="ppn-pln-widget">
+
+  <div class="ppn-hero">
+    <div class="ppn-hero-row">
+      <span class="ppn-badge">🛠 ASISTENCIA RÁPIDA</span>
+      <span class="ppn-trust">★ 4,6/5 Trustpilot</span>
+    </div>
+    <h2 class="ppn-h2">Tu MiPlenitude, más fácil</h2>
+    <p class="ppn-sub">Accesos directos, soluciones a las dudas más frecuentes y los teléfonos oficiales en un solo sitio.</p>
+  </div>
+
+  <div class="ppn-tiles">
+    <a href="https://www.eniplenitude.com" target="_blank" rel="noopener" class="ppn-tile">
+      <div class="ppn-tile-icon">🔐</div>
+      <p class="ppn-tile-title">Acceder a MiPlenitude</p>
+      <p class="ppn-tile-sub">eniplenitude.com</p>
+    </a>
+    <a href="https://play.google.com/store/apps/details?id=com.eni.enigaseluce" target="_blank" rel="noopener" class="ppn-tile">
+      <div class="ppn-tile-icon">📱</div>
+      <p class="ppn-tile-title">Descargar app</p>
+      <p class="ppn-tile-sub">iOS · Android</p>
+    </a>
+    <a href="tel:900373763" class="ppn-tile">
+      <div class="ppn-tile-icon">☎️</div>
+      <p class="ppn-tile-title">Atención cliente</p>
+      <p class="ppn-tile-sub">900 373 763</p>
+    </a>
+    <a href="mailto:clientes@eniplenitude.es" class="ppn-tile">
+      <div class="ppn-tile-icon">✉️</div>
+      <p class="ppn-tile-title">Email</p>
+      <p class="ppn-tile-sub">clientes@eniplenitude.es</p>
+    </a>
+  </div>
+
+  <div class="ppn-card">
+    <p class="ppn-q-title">¿Qué necesitas resolver?</p>
+    <p class="ppn-q-sub">Elige tu situación para ver los pasos</p>
+
+    <div class="ppn-issues" id="ppn-issues">
+      <button type="button" data-issue="acceso" class="ppn-issue-btn">🔑 No puedo acceder</button>
+      <button type="button" data-issue="factura" class="ppn-issue-btn">📄 Ver/descargar factura</button>
+      <button type="button" data-issue="titular" class="ppn-issue-btn">👤 Cambiar titular</button>
+      <button type="button" data-issue="reclamacion" class="ppn-issue-btn">⚠️ Poner reclamación</button>
+    </div>
+
+    <div id="ppn-issue-content" class="ppn-issue-content">
+      <p class="ppn-issue-placeholder">Selecciona una opción arriba para ver la guía rápida.</p>
+    </div>
+  </div>
+
+  <div class="ppn-cross">
+    <div class="ppn-cross-row">
+      <div class="ppn-cross-icon">💡</div>
+      <div>
+        <p class="ppn-cross-title">¿Pensando en revisar tu tarifa?</p>
+        <p class="ppn-cross-sub">Si estás aquí por una factura cara o quieres cancelar, comparar antes puede ahorrarte hasta <strong>180€/año</strong>. Sin compromiso, gratis, en 5 minutos.</p>
+      </div>
+    </div>
+
+    <div class="ppn-cross-cta">
+      <button id="ppn-form-toggle" type="button" class="ppn-btn-primary">Te llamamos gratis</button>
+      <a href="tel:919014228" class="ppn-btn-secondary">📞 919 014 228</a>
+    </div>
+
+    <div id="ppn-form-box" class="ppn-form-box" hidden>
+      <input type="tel" id="ppn-phone" placeholder="Tu teléfono" inputmode="tel" class="ppn-input" />
+      <button id="ppn-send" type="button" class="ppn-btn-primary">Recibir llamada gratuita</button>
+      <p id="ppn-confirm" class="ppn-confirm" hidden>✓ Te llamaremos en breve.</p>
+    </div>
+
+    <p class="ppn-legal">L-V 9-20h · S 9-17:30h · Servicio papernest no asociado a Plenitude</p>
+  </div>
+
+</div>
+
+<style>
+  .ppn-pln-widget, .ppn-pln-widget * { box-sizing: border-box; }
+  .ppn-pln-widget {
+    font-family: 'Avenir','Avenir Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #F7F7F9; padding: 20px; border-radius: 18px 8px 18px 8px;
+    color: #000; max-width: 720px; margin: 24px auto; line-height: 1.5;
+  }
+  .ppn-pln-widget p, .ppn-pln-widget h2 { margin: 0; padding: 0; }
+
+  .ppn-hero { background: linear-gradient(135deg, #5A52FF 0%, #4842D6 100%); border-radius: 18px 8px 18px 8px; padding: 22px; color: #fff; margin-bottom: 12px; }
+  .ppn-hero-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+  .ppn-badge { background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 20px; font-size: 11px; font-weight: 500; letter-spacing: 0.3px; }
+  .ppn-trust { font-size: 12px; opacity: 0.9; }
+  .ppn-h2 { font-size: 22px; font-weight: 500; margin: 0 0 4px; color: #fff; line-height: 1.3; }
+  .ppn-sub { font-size: 14px; opacity: 0.9; color: #fff; }
+
+  .ppn-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-bottom: 12px; }
+  .ppn-tile { background: #fff; border-radius: 12px; padding: 14px; text-decoration: none; color: #000; display: block; transition: transform 0.15s ease; }
+  .ppn-tile:hover { transform: translateY(-2px); }
+  .ppn-tile-icon { font-size: 22px; margin-bottom: 6px; }
+  .ppn-tile-title { font-weight: 500; font-size: 13px; margin: 0; }
+  .ppn-tile-sub { font-size: 11px; color: #63697F; margin: 2px 0 0; word-break: break-word; }
+
+  .ppn-card { background: #fff; border-radius: 18px 8px 18px 8px; padding: 18px; margin-bottom: 12px; }
+  .ppn-q-title { font-size: 13px; font-weight: 500; margin: 0 0 4px; color: #000; }
+  .ppn-q-sub { font-size: 11px; color: #63697F; margin: 0 0 12px; }
+
+  .ppn-issues { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 6px; margin-bottom: 14px; }
+  .ppn-issue-btn { background: #fff; border: 1.5px solid #E5E5EA; padding: 9px 10px; border-radius: 10px; cursor: pointer; font-size: 12px; text-align: left; font-weight: 500; font-family: inherit; color: #000; transition: all 0.15s ease; }
+  .ppn-issue-btn:hover { border-color: #5A52FF; }
+  .ppn-issue-btn.active { border-color: #5A52FF; background: #F3F2FF; }
+
+  .ppn-issue-content { background: #F7F7F9; border-radius: 10px; padding: 14px; font-size: 13px; color: #000; min-height: 60px; line-height: 1.6; }
+  .ppn-issue-content a { color: #5A52FF; }
+  .ppn-issue-placeholder { color: #63697F; margin: 0; }
+
+  .ppn-cross { background: #fff; border-radius: 18px 8px 18px 8px; padding: 18px; border-left: 4px solid #5A52FF; }
+  .ppn-cross-row { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+  .ppn-cross-icon { font-size: 26px; line-height: 1; }
+  .ppn-cross-title { font-weight: 500; font-size: 14px; margin: 0 0 4px; color: #000; }
+  .ppn-cross-sub { font-size: 12px; color: #63697F; margin: 0; }
+  .ppn-cross-sub strong { color: #5A52FF; }
+
+  .ppn-cross-cta { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+  .ppn-btn-primary { background: #5A52FF; color: #fff; border: none; padding: 11px; border-radius: 10px; font-size: 13px; font-weight: 500; cursor: pointer; font-family: inherit; transition: background 0.15s ease; }
+  .ppn-btn-primary:hover { background: #4842D6; }
+  .ppn-btn-secondary { background: #fff; color: #5A52FF; border: 1.5px solid #5A52FF; padding: 10px; border-radius: 10px; font-size: 13px; font-weight: 500; text-decoration: none; text-align: center; display: block; transition: background 0.15s ease; }
+  .ppn-btn-secondary:hover { background: #F3F2FF; }
+
+  .ppn-form-box { margin-top: 10px; padding-top: 10px; border-top: 1px solid #F0F0F2; }
+  .ppn-input { width: 100%; padding: 10px 12px; border: 1px solid #E5E5EA; border-radius: 8px; font-size: 14px; margin-bottom: 8px; font-family: inherit; }
+  .ppn-input:focus { outline: none; border-color: #5A52FF; box-shadow: 0 0 0 3px rgba(90, 82, 255, 0.15); }
+  .ppn-form-box .ppn-btn-primary { width: 100%; }
+  .ppn-confirm { color: #0FC4B2; font-size: 12px; font-weight: 500; text-align: center; margin: 6px 0 0; }
+
+  .ppn-legal { font-size: 10px; color: #63697F; text-align: center; margin: 10px 0 0; }
+</style>
+
+<script>
+(function () {
+  var issues = {
+    acceso: '<strong>1.</strong> Recupera la contraseña desde <a href="https://www.eniplenitude.com" target="_blank" rel="noopener">eniplenitude.com</a> → "He olvidado mi contraseña"<br><strong>2.</strong> Si el problema persiste, llama a Plenitude: <a href="tel:900373763">900 373 763</a><br><strong>3.</strong> Recuerda: necesitas tener al menos un contrato activo para registrarte.',
+    factura: '<strong>1.</strong> Entra en MiPlenitude o la app<br><strong>2.</strong> Menú "Facturas" → selecciona el periodo<br><strong>3.</strong> Botón "Descargar PDF"<br><br>También puedes solicitar facturación electrónica en tus datos personales.',
+    titular: '<strong>1.</strong> Solicítalo desde MiPlenitude → "Datos del contrato" → "Cambio de titular"<br><strong>2.</strong> Documentos necesarios: DNI del nuevo titular, contrato firmado, datos bancarios<br><strong>3.</strong> Plazo habitual: 5-7 días laborables',
+    reclamacion: '<strong>1.</strong> Desde MiPlenitude → "Reclamaciones"<br><strong>2.</strong> O envía email a <a href="mailto:clientes@eniplenitude.es">clientes@eniplenitude.es</a><br><strong>3.</strong> Si no obtienes respuesta en 30 días, puedes acudir a Consumo de tu CCAA'
+  };
+
+  var buttons = document.querySelectorAll('#ppn-issues .ppn-issue-btn');
+  var content = document.getElementById('ppn-issue-content');
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      buttons.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      content.innerHTML = issues[btn.dataset.issue];
+      if (typeof window.dataLayer !== 'undefined') {
+        window.dataLayer.push({ event: 'issue_selected', issue: btn.dataset.issue });
+      }
+    });
+  });
+
+  var formToggle = document.getElementById('ppn-form-toggle');
+  var formBox = document.getElementById('ppn-form-box');
+  var phone = document.getElementById('ppn-phone');
+  var send = document.getElementById('ppn-send');
+  var confirm = document.getElementById('ppn-confirm');
+
+  formToggle.addEventListener('click', function () {
+    formBox.hidden = false;
+    formToggle.style.display = 'none';
+    phone.focus();
+    if (typeof window.dataLayer !== 'undefined') {
+      window.dataLayer.push({ event: 'cta_form_open', source: 'plenitude_area_clientes' });
+    }
+  });
+
+  send.addEventListener('click', function () {
+    var num = phone.value.replace(/\D/g, '');
+    if (num.length < 9) {
+      phone.focus();
+      phone.style.borderColor = '#DC2626';
+      return;
+    }
+    confirm.hidden = false;
+    phone.disabled = true;
+    send.disabled = true;
+    send.textContent = '✓ Enviado';
+    if (typeof window.dataLayer !== 'undefined') {
+      window.dataLayer.push({ event: 'lead_submitted', source: 'plenitude_area_clientes' });
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
